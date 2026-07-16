@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">收款转发</string>
+    <string name="listener_label">收款通知监听</string>
+</resources>
